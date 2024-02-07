@@ -12,13 +12,14 @@
 [package]
 edition = "2021"
 name = "virtio-bindings"
-version = "0.2.1"
+version = "0.2.2"
 authors = ["Sergio Lopez <slp@redhat.com>"]
 description = "Rust FFI bindings to virtio generated using bindgen."
 readme = "README.md"
 keywords = ["virtio"]
 license = "BSD-3-Clause OR Apache-2.0"
 repository = "https://github.com/rust-vmm/vm-virtio"
+resolver = "1"
 
 [dependencies]
 
