@@ -1,3 +1,12 @@
+# Upcoming Release
+
+# v0.2.2
+
+## Added
+
+- Added bindings for virtio_ids.h
+- Regenerate bindings with Linux 6.4.
+
 # v0.2.1
 
 - Regenerate bindings with Linux 6.3.
