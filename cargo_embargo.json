@@ -1,8 +1,0 @@
-{
-  "package": {
-    "virtio-bindings": {
-      "device_supported": false
-    }
-  },
-  "run_cargo": false
-}
